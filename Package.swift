@@ -15,8 +15,7 @@ let package = Package(
     targets: [
         .target(
             name: "SegueManager",
-            path: "SegueManager"
+            path: "src/ios"
         )
     ]
 )
-
