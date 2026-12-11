@@ -8,20 +8,12 @@ let package = Package(
         .macOS(.v10_13)
     ],
     products: [
-        .library(
-            name: "SegueManager",
-            targets: ["SegueManager"]
-        )
+        .library(name: "SegueManager", targets: ["SegueManager"])
     ],
     targets: [
         .target(
             name: "SegueManager",
-            path: "src",
-            exclude: [],
-            sources: [
-                "SegueManager.swift",
-                "SeguePerformer.swift"
-            ]
+            path: "src"
         )
     ]
 )
