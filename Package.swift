@@ -4,16 +4,19 @@ import PackageDescription
 let package = Package(
     name: "SegueManager",
     platforms: [
-        .iOS(.v9),
-        .macOS(.v10_13)
+        .iOS(.v9)
     ],
     products: [
-        .library(name: "SegueManager", targets: ["SegueManager"])
+        .library(
+            name: "SegueManager",
+            targets: ["SegueManager"]
+        )
     ],
     targets: [
         .target(
             name: "SegueManager",
-            path: "src"
+            path: "SegueManager"
         )
     ]
 )
+
