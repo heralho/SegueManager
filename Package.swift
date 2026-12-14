@@ -15,6 +15,13 @@ let package = Package(
     ],
     targets: [
         .target(
-            name: "SegueManager"),
+            name: "SegueManager", 
+	    dependencies: [
+            	.product(
+                	name: "RswiftLibrary",
+                	package: "R.swift"
+            	)
+            ]
+	)
     ]
 )
